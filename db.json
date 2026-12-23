@@ -1,0 +1,94 @@
+{
+  "blog": [
+    {
+      "title": "PHP",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMoZcep0RXEZB5BZ8acb54VoPiCM7CfbYv3zYnnRReKA&s",
+      "description": "What is PHP?\nPHP is an acronym for \"PHP: Hypertext Preprocessor\"\nPHP is a widely-used, open source server-side scripting language\nPHP scripts are executed on the server\nPHP is free to download and use",
+      "category": "Education",
+      "author": "raj",
+      "userId": "MRe8b55t0wc",
+      "id": "zD00Wrn2nEE"
+    },
+    {
+      "title": "javascript",
+      "category": "Technology",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQMOv-dIXrDBoFuSDo5AgOf_t-58gXlUWIuHgmlZ0V3A&s=10",
+      "description": "JavaScript is a high-level programming language used primarily to make websites interactive and dynamic. Alongside HTML and CSS, it serves as one of the three core technologies of the World Wide Web",
+      "author": "raj",
+      "userId": "MRe8b55t0wc",
+      "id": "1HUWWRxKsfo"
+    },
+    {
+      "title": "CSS",
+      "category": "Education",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm_i-ne5V7GEjzNJbyBucydjrs_twJiyGgXhnujR886g&s=10",
+      "description": "CSS (Cascading Style Sheets) is the standard stylesheet language used to control the visual presentation, layout, and design of web pages written in markup languages like HTML. Along with HTML (which provides structure) and JavaScript (which adds interactivity), CSS is one of the three core technologies of the web",
+      "author": "Nevil",
+      "userId": "mqJ3WAey1oI",
+      "id": "wLMaopaUWi8"
+    },
+    {
+      "title": "HTML",
+      "category": "Education",
+      "description": "HTML (HyperText Markup Language) is the standard markup language used to structure and display content on web pages. In day-to-day web work, ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxWHh-pLIDlSrwEAhAVgMM4PIZmvad4dSo6hHg7b6Ogg&s=10",
+      "author": "Pruthvi",
+      "userId": "WLFsZq3ECqY",
+      "id": "eLoYiqGtvAI"
+    },
+    {
+      "title": "C",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsh3wbZBIdR2XhJEgaYLnAjql5Ebbt8PoI8hAYbOaF8g&s=10",
+      "category": "Education",
+      "description": "C is  [Highlight start] a general-purpose, compiled, procedural programming language [Highlight end]  created by Dennis Ritchie at Bell Labs in 1972 (originally to build Unix) that pairs fast execution with low-level memory control.",
+      "author": "Pruthvi",
+      "userId": "WLFsZq3ECqY",
+      "id": "xMaLLECoY6k"
+    },
+    {
+      "category": "Travel",
+      "title": "Dwarka",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaD3E1NzMjJtQYxAlBoz7oYizC9LwFSfnffnFAhm-AHg&s",
+      "description": "Dwarka is a sacred coastal town in the Devbhumi Dwarka district of Gujarat, India, renowned as one of the four Hindu Char Dham pilgrimage sites and the legendary kingdom of Lord Krishna.",
+      "author": "Pruthvi",
+      "userId": "WLFsZq3ECqY",
+      "id": "oTjz5o1APzE"
+    },
+    {
+      "title": "Ladakh",
+      "category": "Travel",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS47YuRERnIgEB6nVC9-wrOCSWVvW-GCr55rrxvAx3j9w&s",
+      "description": "Ladakh is a high-altitude cold desert and union territory in northern India, sitting between the Karakoram and Himalayan ranges and often nicknamed \"Little Tibet\" or the \"land of high mountain passes\".",
+      "author": "Pruthvi",
+      "userId": "WLFsZq3ECqY",
+      "id": "QobygXjS0tw"
+    }
+  ],
+  "users": [
+    {
+      "name": "pruthvi",
+      "email": "p@gmail.com",
+      "password": "p123",
+      "id": "b-DBSH0YU7g"
+    },
+    {
+      "name": "raj",
+      "email": "raj@gmail.com",
+      "password": "123",
+      "id": "MRe8b55t0wc"
+    },
+    {
+      "name": "Nevil",
+      "email": "nevil@gmail.com",
+      "password": "123",
+      "id": "mqJ3WAey1oI"
+    },
+    {
+      "name": "Pruthvi",
+      "email": "pruthvi@gmail.com",
+      "password": "123",
+      "id": "WLFsZq3ECqY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
